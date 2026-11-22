@@ -78,3 +78,7 @@
 #viewer-content:has(.film-credit) video{width:100%;min-height:0;flex:0 1 auto;max-height:calc(100% - 90px)}
 .film-credit{flex:0 0 auto;max-width:100%;font-size:12px;line-height:1.5;color:#aaa;text-align:center;overflow-wrap:anywhere}
 .film-credit a{text-decoration:underline}
+
+/* Preserve the exact official JAYAHU photograph without cropping or color filters. */
+.media-card.official-film .media-frame img{object-fit:contain;filter:none;transform:none}
+.featured-image[data-feature="jayahu"] img{object-fit:contain;filter:none}
