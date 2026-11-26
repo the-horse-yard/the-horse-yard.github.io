@@ -82,3 +82,14 @@
 /* Preserve the exact official JAYAHU photograph without cropping or color filters. */
 .media-card.official-film .media-frame img{object-fit:contain;filter:none;transform:none}
 .featured-image[data-feature="jayahu"] img{object-fit:contain;filter:none}
+
+/* Only INVISIBLE DIALOGUE: preserve the locked portrait and keep credits readable. */
+.media-card[data-film="invisible-dialogue"] .media-frame{aspect-ratio:548/721;background:#111}
+.media-card[data-film="invisible-dialogue"] .media-frame img{object-fit:contain;filter:none;transform:none}
+#viewer-content.invisible-dialogue-viewer{flex-direction:column;gap:10px}
+#viewer-content.invisible-dialogue-viewer video{min-height:0;max-height:calc(100% - 62px);width:100%;object-fit:contain;background:#080808}
+#viewer-content.invisible-dialogue-viewer .film-credit{flex:none;max-width:900px;padding:0 16px 8px;font-size:11px;line-height:1.4;text-align:center;color:#bbb}
+#viewer-content.invisible-dialogue-viewer .film-credit a{color:inherit}
+
+#viewer-content.invisible-dialogue-viewer > .branded-media{width:100%;min-height:0;flex:1;display:flex;align-items:center;justify-content:center}
+#viewer-content.invisible-dialogue-viewer > .branded-media video{max-height:100%}
